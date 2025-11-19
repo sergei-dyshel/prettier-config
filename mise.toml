@@ -1,0 +1,13 @@
+[env]
+MISE_EXPERIMENTAL = 1
+
+[task_config]
+includes = ['mise.tasks.toml']
+
+[settings]
+task.monorepo_depth = 2
+
+[tasks.build]
+description = 'No build task configured'
+run = 'echo No build task configured'
+

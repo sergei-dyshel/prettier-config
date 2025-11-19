@@ -1,0 +1,9 @@
+#:schema https://mise.jdx.dev/schema/mise-task.json
+
+[format-check]
+description = 'Check formatting'
+run = 'prettier . --check'
+
+[format-write]
+description = 'Check formatting and apply auto-fix rules'
+run = 'prettier . --check --write'
