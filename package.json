@@ -2,6 +2,9 @@
   "name": "@sergei-dyshel/prettier-config",
   "version": "1.0.0",
   "description": "Personal Prettier config",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
   "scripts": {},
   "repository": {
     "type": "git",
