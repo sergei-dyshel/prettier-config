@@ -1,6 +1,7 @@
 #:schema https://mise.jdx.dev/schema/mise-task.json
 
 [format-check]
+wait_for = "//packages/*:build"
 description = 'Check formatting'
 run = 'prettier . --check'
 
