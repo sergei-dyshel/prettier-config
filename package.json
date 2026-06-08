@@ -27,7 +27,7 @@
   },
   "peerDependencies": {
     "prettier": "$prettier",
-    "prettier-plugin-jsdoc": "$pretter-plugin-jsdoc",
+    "prettier-plugin-jsdoc": "$prettier-plugin-jsdoc",
     "prettier-plugin-organize-imports": "$prettier-plugin-organize-imports"
   }
 }
