@@ -10,6 +10,4 @@ export default {
   ],
   printWidth: 100,
   jsdocCommentLineStrategy: "keep",
-  // never wrap markdown paragraphs
-  proseWrap: "never",
 };
