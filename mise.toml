@@ -2,7 +2,7 @@
 MISE_EXPERIMENTAL = 1
 
 [task_config]
-includes = ['mise.tasks.toml']
+includes = ['../markdownlint-config/mise.tasks.toml', 'mise.tasks.toml']
 
 [settings]
 task.monorepo_depth = 2

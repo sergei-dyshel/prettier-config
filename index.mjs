@@ -10,4 +10,12 @@ export default {
   ],
   printWidth: 100,
   jsdocCommentLineStrategy: "keep",
+  overrides: [
+    {
+      files: "*.jsonc",
+      options: {
+        trailingComma: "none",
+      },
+    },
+  ],
 };

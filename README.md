@@ -1,6 +1,6 @@
-Shared base Prettier config used for my projects.
+# Shared base Prettier config used for my projects
 
-# Usage
+## Usage
 
 ```shell
 npm install --save-dev @sergei-dyshel/prettier-config
